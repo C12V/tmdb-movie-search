@@ -1,0 +1,3 @@
+spring.application.name=movie-database
+tmdb.api.key=SUA_CHAVE_TMDB_AQUI
+tmdb.api.url=https://api.themoviedb.org/3/search/movie
